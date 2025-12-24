@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box0;
+}
+body{
+    background: black;
+}
+
+header{
+    /* background: #f64747; */
+    height: 14vh;
+    padding-inline: 2rem;  
+    /* right and left margin  */
+
+    /* to fix at top  */
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 5;
+
+}
+
+
+.navbar{
+    width: 80%;
+    height: 100%;
+    margin: auto;
+    /* background: #000000; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.link{
+    color: white;
+    font-size: .95rem;
+}
+    a{
+        text-decoration: none;
+        text-transform: uppercase;
+
+    }
+
+    .logo{
+        font-size: 2rem;
+        color: white;
+    }
+section{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    font-size: 4.5;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+p{
+    font-size: 1rem;
+    color: white;
+    opacity: .7;
+    line-height: 1.7rem;
+    margin-block: .7rem;
+    max-width: 650px;
+    text-align: center;
+}
+
+.hero{
+    background-image: url(images/bridz.jpg);
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+
+    position: relative;
+    isolation: isolate;
+}
+
+.hero::before{
+    content: '';
+    position: absolute;
+  background: repeating-radial-gradient(
+    transparent ,
+    rgba(255, 0, 0, 0.26) 70%
+  );
+    inset: 0;
+    z-index: -1;
+}
+
+.fa-play{
+    font-size: 1.4rem;
+    color: white;
+
+    border: .1rem solid white;
+    padding: 1.1rem 1.65rem;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 20%;
+}
+h2{
+    font-size: 1.9rem;
+    color: white;
+    font-weight: 400;
+}
+.card-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+    margin-block: 4rem;
+}
+
+.card{
+    width: 19rem;
+    height: 55vh;
+    background: #dd2525;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    
+}
+.card:nth-child(1){
+    background-image: url(images/canberra.jpg);
+}
+.card:nth-child(2){
+    background-image: url(images/karijini_national_park.jpg);
+}
+.card:nth-child(3){
+    background-image: url(images/the_pinnacles.jpg);
+}
+/* text ko niche move krna h  */
+.content{
+    position: absolute;
+    bottom: 10%;
+    left: 0;
+    right: 0;
+    text-align: center;
+
+}
+
+h3{
+    font-size: 1.3rem;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    line-height: 2.5rem;
+}
+
+span{
+    color:white;
+    text-transform: uppercase;
+}

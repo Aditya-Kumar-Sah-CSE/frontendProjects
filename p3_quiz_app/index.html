@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF_8">
+    <meta name="viewport" content="width=device_width, initial_scale=1.0">
+    <title>Quiz App</title>
+    <!__ font awesome __>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font_awesome/6.7.2/css/all.min.css" integrity="sha512_Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no_referrer" />
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header >
+      <h1>Quiz App</h1>
+    </header>
+    <main >
+        <div class="contianer">
+            <h2 id="question">
+              Question Tag
+            </h2>
+            <ul>
+                <li> 
+                    <input type="radio" class="answer" name="option" id="option_a">
+                    <!-- <!__ name for only  __> -->
+                
+                <label for="option_a" id="text_option_a">Option_A</label></li>
+                <li> <input type="radio" class="answer" name="option" id="option_b">
+                <label for="option_b" id="text_option_b">Option_B</label></li>
+                <li> <input type="radio" class="answer" name="option" id="option_c">
+                <label for="option_c" id="text_option_c">Option_C</label></li>
+                <li> <input type="radio" class="answer" name="option" id="option_d">
+                <label for="option_d" id="text_option_d">Option_D</label></li>
+            </ul>
+            <button type="submit" id="btn">Summit</button>
+           </div>
+    </main>
+    <footer>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

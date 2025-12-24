@@ -1,0 +1,43 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+
+body{
+    background-color: rgb(198, 243, 153);
+    height: 100vh;
+    display: block;
+    justify-content: center;
+      text-align: center;
+} 
+header{
+    padding: 10px;
+    
+}
+header h1{
+    color:red;
+
+}
+main {
+    flex-basis: 100px;
+    height: 900px;
+    background-color: beige;
+    
+} 
+.class1 label{
+    display: block;
+}
+.class1 input{
+    width: 50%;
+    height: 20px;
+}
+ button{
+    padding: 10px;
+    width: 50%;
+background-color: blueviolet;
+color: darkgreen;
+font-size: 20px;
+cursor: pointer;
+font-weight: bold;
+}

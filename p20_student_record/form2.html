@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>studentRecord</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- <script src="form.js"></script> -->
+    <header>
+        <h1>Students Record</h1>
+        <p>The Engineering Students</p>
+    </header>
+    <main>
+       
+        <form method="post" id="form"> 
+        <div class="class1">
+            <label>Name:</label>
+            <input type="text" name="name">
+        </div>
+        <div class="class1">
+            <label>Collage Name:</label>
+            <input type="text" name="collageName">
+        </div>
+        <div class="class1">
+            <label>Branch:</label>
+            <input type="text" name="branch">
+            <!-- <select name="branch" >
+                <label for="CSE"></label>
+                <input type="radio" name="CSE">
+
+            </select> -->
+        </div>
+        <div class="class1">
+            <label>Semester:</label>
+            <input type="text" name="semester">
+        </div>
+        <div class="class1">
+            <label>CGP:</label>
+            <input type="text" name="cgp">
+        </div>
+    
+    
+    
+        <div class="class1">
+            <label>Roll no:</label>
+            <input type="text" name="roll">
+        </div>
+        <div class="class1">
+            <label>D.O.B:</label>
+            <input type="date" name="dob">
+        </div>
+        <!-- <div class="class1">
+            <label>Gender:</label>
+            <select name="gender" id="gender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+        </div> -->
+        <div class="ciass1" style="display: flex; justify-content: center ;padding: 10px;margin: 10px;"
+        ><label >Gander: </label>
+            <table border="2px"; >
+                <tr>
+            <td><label for="male">male:</label>
+                <input type="radio" name="gender" id="male"
+                value="male"></td>
+
+                <td>
+                    <label for="female">,         female:</label>
+                    <input type="radio" name="gender" id="female"
+                    value="female">
+                </td>
+                    <td>
+                        <label for="other">,        other:</label>
+                        <input type="radio" name="gender" id="other"
+                        value="other">
+                    </td>
+                        
+        </tr>
+        </table>
+        </div>
+
+        <div class="class1">
+            <label>Email address/Gmail Account:</label>
+            <input type="text" name="gmail" placeholder="xyz1234@gmail.com">
+        </div>
+    
+        <div class="class1">
+            <label>Mobile no:</label>
+            <input type="text" name="mobile">
+        </div>
+        <div class="class1">
+            <label>WhatsApp no:</label>
+            <input type="text" name="whatsapp">
+        </div>
+        <div class="class1">
+            <label>Git Account:</label>
+            <input type="text" name="git">
+        </div>
+        <div class="class1">
+            <label>LinkedIn:</label>
+            <input type="text" name="linkedin">
+        </div>
+    
+        <div class="class1">
+            <label>JEE Rank:</label>
+            <input type="text" name="jee">
+        </div>
+        <div class="class1">
+            <label>12th%:</label>
+            <input type="text" name="_12th">
+        </div>
+        <div class="class1">
+            <label>12th Board:</label>
+<select name="_12boad" >
+    <option value="cbse">CBSE</option>
+    <option value="ise">ISE</option>
+    <option value="state">State Board</option>
+</select>
+        </div>
+    
+    
+        <div class="class1">
+            <label>10th %:</label>
+            <input type="text" name="_10th">
+        </div>
+        <div class="class1">
+            <label>10th Board:</label>
+            <select name="_10boad" >
+                <option value="cbse">CBSE</option>
+                <option value="icse">ICSE</option>
+                <option value="state">State Board</option>
+            </select>
+        </div>
+    
+     
+        <div class="button">
+            <button name="button">Submit</button>
+        </div>
+    
+    <div id="res" style="color: green; font-size: 14px;"></div>
+    </form>
+    </main>
+   <script>
+   let url='https://script.google.com/macros/s/AKfycbwXrf-IpIyIxbGa2VpqpqeFc_3qczmnyEh1KRYeZvMbH93CR6s8akm6tLRijFXU7OlHyg/exec';
+
+    let form=document.querySelector('#form');
+     form.addEventListener("submit",(e)=>{
+        e.target.button.innerHTML="submiting...";
+        let d=new FormData(form);
+        fetch(url,{
+            method:"post",
+            body: d
+        }).then((res)=>res.text())
+        .then((finalRes)=>{
+            e.target.button.innerHTML="submited";
+    document.getElementById("res").innerHTML=finalRes;
+    form.reset();
+    setTimeout(()=>{
+        document.getElementById("res").innerHTML=
+        '';
+    },5000)
+            
+            
+              })
+        e.preventDefault();
+    })
+    </script>
+    
+</body>
+</html>

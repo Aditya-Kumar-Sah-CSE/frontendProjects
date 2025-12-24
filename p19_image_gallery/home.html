@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image gallery With filter category </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="search">
+        <img src="images/search1.jpg" alt="search-img">
+        <div class="content">
+            <h1>Image Gallery </h1>
+            <p>filter any image within a second</p>
+            <div class="search-box">
+                <i class="uil uil-search"></i>
+                <!-- <input type="text" placeholder="Search images"> -->
+            </div>
+        </div>
+    </section>
+   <div class="upload-section">
+  <h2>Upload Images</h2>
+  <input type="file" id="imageUpload" accept="image/*" multiple>
+</div>
+
+<h2 style="text-align:center;">My Photos</h2>
+<div id="gallery" data-name="my" ></div>
+<div class="container">
+    <!-- filter buttons -->
+    <div class="filter_button">
+    <button class="active"  data-name="all">Show All</button>
+    <button data-name="animals">Animals</button>
+    <button data-name="birds">Birds</button>
+    <button data-name="mountains">Mountains</button>
+    <button data-name="rivers">Rivers</button>
+    <button data-name="my">My Photos</button>
+
+</div>
+
+    <!-- images cards -->
+     <div class="filterable_cards">
+
+        <div class="card" data-name="animals">
+            <img src="images/animals/a1.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">Animal</h6>
+                <p class="card_text">image of animals</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+        </div>
+
+         <div class="card" data-name="animals">
+            <img src="images/animals/a2.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">Animal</h6>
+                <p class="card_text">image of animals</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+         </div>
+             <div class="card" data-name="animals">
+            <img src="images/animals/a3.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">Animal</h6>
+                <p class="card_text">image of animals</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+        </div>
+             <div class="card" data-name="animals">
+            <img src="images/animals/a4.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">Animal</h6>
+                <p class="card_text">image of animals</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+        </div>
+         <div class="card" data-name="animals">
+            <img src="images/animals/a5.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">Animal</h6>
+                <p class="card_text">image of animals</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+        </div>
+         <div class="card" data-name="animals">
+            <img src="images/animals/a6.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">Animal</h6>
+                <p class="card_text">image of animals</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+            
+        </div>
+        <!-- birds -->
+        <div class="card" data-name="birds">
+            <img src="images/birds/bi1.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">bird</h6>
+                <p class="card_text">image of birds</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+        </div>
+
+         <div class="card" data-name="birds">
+            <img src="images/birds/bi2.webp" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">Birds</h6>
+                <p class="card_text">image of birds</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+         </div>
+             <div class="card" data-name="birds">
+            <img src="images/birds/bi3.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">bird</h6>
+                <p class="card_text">image of birds</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+            </div>
+             <div class="card" data-name="birds">
+            <img src="images/birds/bi4.webp" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">bird</h6>
+                <p class="card_text">image of birds</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+            </div>
+
+            <!-- mountain -->
+        
+            <div class="card" data-name="mountains">
+            <img src="images/mountains/m1.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">mountain</h6>
+                <p class="card_text">image of mountains</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+        </div>
+
+         <div class="card" data-name="mountains">
+            <img src="images/mountains/m2.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">mountain</h6>
+                <p class="card_text">image of mountains</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+         </div>
+             <div class="card" data-name="mountains">
+            <img src="images/mountains/m3.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">mountain</h6>
+                <p class="card_text">image of mountains</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+        </div>
+             <div class="card" data-name="mountains">
+            <img src="images/mountains/m4.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">mountain</h6>
+                <p class="card_text">image of mountains</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+        </div>
+         <div class="card" data-name="mountains">
+            <img src="images/mountains/m5.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">Animal</h6>
+                <p class="card_text">image of animals</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+        </div>
+          <div class="card" data-name="rivers">
+            <img src="images/rivers/r1.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">river</h6>
+                <p class="card_text">image of rivers</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+        </div>
+
+         <div class="card" data-name="rivers">
+            <img src="images/rivers/r2.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">river</h6>
+                <p class="card_text">image of rivers</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+         </div>
+             <div class="card" data-name="rivers">
+            <img src="images/rivers/r3.jpg" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">river</h6>
+                <p class="card_text">image of rivers</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+        </div>
+             <div class="card" data-name="rivers">
+            <img src="images/rivers/r4.png" alt="" srcset="">
+            <div class="card_body">
+                <h6 class="card_title">river</h6>
+                <p class="card_text">image of rivers</p>
+                <a href="https://images.unsplash.com/photo-1552410260-69eec0b26b57?auto=format&fit=crop&w=800&q=80" download class="download-btn">
+        <i class="fa fa-download"></i>
+      </a>
+            </div>
+        </div>
+        
+        </div>
+  
+
+
+        
+     <!-- <button class="load-more">LOde More</button> -->
+  <!-- Background dim layer -->
+  <div class="dim-bg" id="dim"></div>
+
+</div>      
+  <footer style="text-align: center; color: aliceblue; font-size: 2rem; font-weight: bolder;">
+    © 2025 All Rights Reserved.
+  </footer>
+   <script src="main.js"></script>
+</body>
+</html>
